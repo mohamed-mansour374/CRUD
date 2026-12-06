@@ -1,0 +1,17 @@
+input {
+  border: 1px solid black !important;
+  border-radius: 10px !important;
+}
+
+.row .title {
+  text-transform: uppercase;
+}
+
+table th {
+  text-transform: uppercase;
+}
+
+th,
+td {
+  padding: 5px;
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD</title>
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body> 
+    <header>
+      <div class="container p-3">
+        <div class="row g-3 mx-0">
+          <div class="title text-center fw-bold">
+            <h1>CRUD</h1>
+            <p class="fs-4">product management system</p>
+          </div>
+          <div class="col-12">
+            <input
+              id="title"
+              class="form-control"
+              type="text"
+              placeholder="title"
+            />
+          </div>
+          <div class="row g-2 mx-0">
+            <div class="col-sm-12 col-md-3">
+              <input
+                onkeyup="getTotal()"
+                id="price"
+                class="form-control"
+                type="number"
+                placeholder="price"
+              />
+            </div>
+            <div class="col-sm-12 col-md-3">
+              <input
+                onkeyup="getTotal()"
+                id="taxis"
+                class="form-control"
+                type="number"
+                placeholder="taxis"
+              />
+            </div>
+            <div class="col-sm-12 col-md-2">
+              <input
+                onkeyup="getTotal()"
+                id="ads"
+                class="form-control"
+                type="number"
+                placeholder="ads"
+              />
+            </div>
+            <div class="col-sm-12 col-md-2">
+              <input
+                onkeyup="getTotal()"
+                id="discount"
+                class="form-control"
+                type="number"
+                placeholder="discount"
+              />
+            </div>
+            <div class="col-sm-12 col-md-2 bg-primary text-white rounded-3 d-flex">
+              <p class="m-auto">total :<span id="total"> </span></p>
+            </div>
+          </div>
+          <div class="col-12">
+            <input
+              id="count"
+              class="form-control"
+              type="number"
+              placeholder="count"
+            />
+          </div>
+          <div class="col-12">
+            <input
+              id="category"
+              class="form-control"
+              type="text"
+              placeholder="category"
+            />
+          </div>
+          <div class="col-12">
+            <button id="create" class="btn btn-primary w-100 rounded-5">
+              create
+            </button>
+          </div>
+          <div class="col-12">
+            <input
+              onkeyup="searhData(this.value)"
+              id="search"
+              class="form-control"
+              type="text"
+              placeholder="search"
+            />
+          </div>
+          <div class="col-sm-12 col-md-6">
+            <button
+              onclick="getSearchMood(this.id)"
+              id="searchTitle"
+              class="btn btn-primary w-100 rounded-5"
+            >
+              search by title
+            </button>
+          </div>
+          <div class="col-sm-12 col-md-6">
+            <button
+              onclick="getSearchMood(this.id)"
+              id="searchCategory"
+              class="btn btn-primary w-100 rounded-5"
+            >
+              search by category
+            </button>
+          </div>
+          <div id="deleteAll" class="col-12"></div>
+          <div class="col-sm-3 col-lg-12">
+            <table class="w-100 text-center ">
+              <thead>
+                <tr>
+                  <th>id</th>
+                  <th>title</th>
+                  <th>price</th>
+                  <th>taxis</th>
+                  <th>ads</th>
+                  <th>discount</th>
+                  <th>total</th>
+                  <th>category</th>
+                  <th>update</th>
+                  <th>delete</th>
+                </tr>
+              </thead>
+              <tbody id="tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
